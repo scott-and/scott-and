@@ -1,16 +1,12 @@
 # Scott Anderson
 
-**Cloud engineer. AWS + Azure.**
-
-Cloud engineering, *well executed* | thoughtfully engineered, built with high stress tolerance, integrated with cost controls.
-
-—
+**Cloud engineer | AWS | Azure.**
 
 ## What's here
 
 - **[atlas-multicloud-migration](https://github.com/scott-and/atlas-multicloud-migration)** — multi-cloud lift-and-shift on AWS + Azure, Terraform-managed, $15/month live infrastructure.
 
-More repos coming as I document the rest of my work.
+More repos coming as I start to document the rest of my work.
 
 ## About
 
