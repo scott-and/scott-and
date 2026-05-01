@@ -1,16 +1,24 @@
-## Hi there 👋
+# Scott Anderson
 
-<!--
-**scott-and/scott-and** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cloud engineer. AWS + Azure.**
 
-Here are some ideas to get you started:
+Cloud engineering, *well executed* | thoughtfully engineered, built with high stress tolerance, integrated with cost controls.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+—
+
+## What's here
+
+- **[atlas-multicloud-migration](https://github.com/scott-and/atlas-multicloud-migration)** — multi-cloud lift-and-shift on AWS + Azure, Terraform-managed, $15/month live infrastructure.
+
+More repos coming as I document the rest of my work.
+
+## About
+
+Cloud engineer based at Langley AFB, finishing active service December 2026. B.S. Cloud Computing in under a year, 11 industry certifications across CompTIA, AWS, and Microsoft Azure. Currently studying for HashiCorp Terraform Associate.
+
+Open to relocation. Pursuing high-impact cloud and DevOps roles.
+
+## Find me
+
+- Portfolio — [scottanderson.cloud](https://scottanderson.cloud)
+- Email — scottand1337@gmail.com
