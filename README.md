@@ -4,9 +4,9 @@
 
 ## What's here
 
-- **[atlas-multicloud-migration](https://github.com/scott-and/atlas-multicloud-migration)** — multi-cloud lift-and-shift on AWS + Azure, Terraform-managed, $15/month live infrastructure.
+- **[atlas-multicloud-migration](https://github.com/scott-and/atlas-multicloud-migration)** — multi-cloud lift-and-shift on AWS + Azure, Terraform-managed, $17/month live infrastructure.
 
-More repos coming as I start to document the rest of my work.
+More repos coming as I start to document the rest of my projects!
 
 ## About
 
