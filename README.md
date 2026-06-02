@@ -10,7 +10,7 @@ More repos coming as I start to document the rest of my projects!
 
 ## About
 
-Cloud engineer based at Langley AFB, finishing active service December 2026. B.S. Cloud Computing in under a year, 11 industry certifications across CompTIA, AWS, and Microsoft Azure. Currently studying for HashiCorp Terraform Associate.
+Cloud engineer based at Langley AFB, finishing active service February 2027. B.S. Cloud Computing in under a year, 13 industry certifications across CompTIA, AWS, and Microsoft Azure. Currently learning / experimenting a ton with Terraform!
 
 Open to relocation. Pursuing high-impact cloud and DevOps roles.
 
